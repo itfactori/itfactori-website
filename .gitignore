@@ -24,3 +24,4 @@ logs
 # VSC
 .history
 config.bat
+.vercel

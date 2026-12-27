@@ -61,6 +61,13 @@ const services = [
     technologies: ['Government Affairs', 'B2G', 'B2B', 'B2C']
   },
   {
+    icon: aiIcon,
+    title: 'Construction Bid Data',
+    description:
+      'Weekly lists of US contractors actively bidding on state DOT and public projects, with company, trade, project, bid date and business phone. Built for estimating firms and sales teams.',
+    technologies: ['DOT Bid Data', 'Weekly Lists', 'US Contractors', 'Lead Research']
+  },
+  {
     icon: appDevIcon,
     title: 'Mobile Development',
     description:

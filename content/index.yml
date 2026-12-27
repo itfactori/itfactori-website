@@ -90,7 +90,7 @@ faq:
       questions:
         - label: What services does ITFactori offer?
           content: |
-            ITFactori provides comprehensive software solutions including custom web and mobile application development, cloud infrastructure setup, DevOps services, digital transformation consulting, and ongoing maintenance and support. We work with businesses of all sizes to deliver technology solutions that drive growth.
+            ITFactori provides comprehensive software solutions including custom web and mobile application development, weekly US construction bid data for estimating firms, cloud infrastructure setup, DevOps services, digital transformation consulting, and ongoing maintenance and support. We work with businesses of all sizes to deliver technology solutions that drive growth.
         - label: What technologies do you work with?
           content: |
             We work with modern technology stacks including JavaScript frameworks (Vue.js, Nuxt.js, React), cloud platforms (AWS, Azure, GCP), mobile development, databases, and various backend technologies. Our team stays current with the latest tools and best practices to deliver optimal solutions.
